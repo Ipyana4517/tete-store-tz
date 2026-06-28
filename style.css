@@ -16,35 +16,46 @@ body {
     color: #D4AF37;
 }
 
-/* Header & Nav Links */
+/* --- Optimized Responsive Header Layout --- */
 header {
     background-color: #111111;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 20px 8%;
+    padding: 15px 5%;
     position: sticky;
     top: 0;
     z-index: 100;
     border-bottom: 2px solid #D4AF37;
+    flex-wrap: wrap; /* Allows safe spacing adjustments on small displays */
+    gap: 15px;
 }
 
 header .logo {
-    font-size: 24px;
+    font-size: 22px;
     font-weight: 700;
     color: #ffffff;
     letter-spacing: 1px;
+    white-space: nowrap; /* Forces logo to stay cleanly on one single line */
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px 15px; /* Neatly stacks nav links into rows if room runs out */
 }
 
 nav a {
-    margin: 0 15px;
     text-decoration: none;
     color: #ffffff;
     font-weight: 500;
     text-transform: uppercase;
-    font-size: 13px;
+    font-size: 12px;
     letter-spacing: 1px;
     transition: color 0.3s;
+    white-space: nowrap;
 }
 
 nav a:hover {
@@ -52,22 +63,27 @@ nav a:hover {
 }
 
 .cart-icon {
-    font-size: 22px;
+    font-size: 20px;
     cursor: pointer;
     position: relative;
     color: #ffffff;
+    padding: 5px;
 }
 
-#cart-count {
-    position: absolute;
-    top: -8px;
-    right: -10px;
-    background-color: #D4AF37;
-    color: #111111;
-    font-size: 11px;
-    font-weight: bold;
-    padding: 2px 6px;
-    border-radius: 50%;
+/* Mobile Responsiveness Fine-Tuning */
+@media (max-width: 600px) {
+    header {
+        justify-content: space-between;
+        padding: 15px 20px;
+    }
+    
+    nav {
+        order: 3; /* Pushes the menu items neatly underneath the logo and bag line */
+        width: 100%;
+        justify-content: center;
+        border-top: 1px solid #222;
+        padding-top: 10px;
+    }
 }
 
 /* Hero Section */
