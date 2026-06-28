@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TETE_STORE TZ | Premium Collections</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">TETE_STORE <span class="gold-text">TZ</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="#services">Our Service</a>
+            <a href="#products">Products</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div class="cart-icon" onclick="toggleCartModal()">
+            <i class="fas fa-shopping-bag"></i>
+            <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Elevate Your Style with <span class="gold-text">TETE_STORE TZ</span></h1>
+            <p>Discover premium hand bags, elegant dresses, and modern kitchen utensils.</p>
+            <a href="shop.html" class="btn">Explore Products</a>
+        </div>
+    </section>
+
+    <section id="services" class="services-section">
+        <h2>Our Service</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-shipping-fast"></i>
+                <h3>Reliable Delivery</h3>
+                <p>Fast and secure shipping across Tanzania right to your doorstep.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-certificate"></i>
+                <h3>Premium Quality</h3>
+                <p>Carefully selected items ensuring you get only the finest quality.</p>
+            </div>
+            <div class="service-card">
+                <i class="fab fa-whatsapp"></i>
+                <h3>24/7 Support</h3>
+                <p>Instant order confirmation and assistance via WhatsApp.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="products-section">
+        <h2>Our Collections</h2>
+        <p class="collections-subtitle">Select a category to explore our premium selections</p>
+        
+        <div class="collections-category-grid">
+            <div class="category-card item-handbags" onclick="filterCategory('handbags')">
+                <div class="category-card-content">
+                    <h3>Hand Bags</h3>
+                    <span>Explore Luxury <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </div>
+
+            <div class="category-card item-dresses" onclick="filterCategory('dresses')">
+                <div class="category-card-content">
+                    <h3>Dresses</h3>
+                    <span>Explore Elegant <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </div>
+
+            <div class="category-card item-utensils" onclick="filterCategory('utensils')">
+                <div class="category-card-content">
+                    <h3>Utensils</h3>
+                    <span>Explore Modern <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-grid" id="product-container">
+            </div>
+    </section>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="toggleCartModal()">&times;</span>
+            <h2>Your Shopping Bag</h2>
+            <div id="cart-items-list"></div>
+            <div class="cart-summary">
+                <p><strong>Total Items:</strong> <span id="modal-total-qty">0</span></p>
+                <button class="whatsapp-checkout-btn" onclick="sendWhatsAppOrder()">
+                    <i class="fab fa-whatsapp"></i> Place Order via WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <footer id="contact">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h3>TETE_STORE <span class="gold-text">TZ</span></h3>
+                <p>Your ultimate destination for quality and luxury essentials.</p>
+                <div class="social-links">
+                    <a href="https://wa.me/255743110417" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-contact">
+                <h4>Get In Touch</h4>
+                <p><i class="fas fa-phone"></i> +255 743 110 417</p>
+                <p><i class="fas fa-envelope"></i> info@tetestoretz.com</p>
+            </div>
+            <div class="footer-sponsor">
+                <h4>Sponsors</h4>
+                <p class="sponsor-name">The Edwins</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 TETE_STORE TZ. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
